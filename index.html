@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión Zaitun</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'olive-green': {
+                '50': '#f0f5f1',
+                '100': '#dde9df',
+                '200': '#c0d5c5',
+                '300': '#9cbba5',
+                '400': '#749e83',
+                '500': '#558165',
+                '600': '#426a52',
+                '700': '#355644',
+                '800': '#2c4638',
+                '900': '#263b2f',
+                '950': '#122018',
+              },
+              'gold': {
+                '50': '#fefbf2',
+                '100': '#fcf4d9',
+                '200': '#f9e8b2',
+                '300': '#f5d680',
+                '400': '#f1be56',
+                '500': '#eca537',
+                '600': '#d9872a',
+                '700': '#b46723',
+                '800': '#925021',
+                '900': '#78431f',
+                '950': '#45230e',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://unpkg.com/recharts/umd/Recharts.min.js"></script>
+    <script src="https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js"></script>
+    <script src="https://unpkg.com/jspdf-autotable@latest/dist/jspdf.plugin.autotable.js"></script>
+    <script src="https://unpkg.com/xlsx/dist/xlsx.full.min.js"></script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
